@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for Arcwarden, a Windows password manager published by TonyBlu.">
+  <title>Arcwarden Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      line-height: 1.65;
+      background: Canvas;
+      color: CanvasText;
+    }
+    body { max-width: 75ch; margin: auto; padding: 2rem clamp(1rem, 4vw, 2.5rem) 4rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    article + article { border-top: 1px solid GrayText; margin-top: 3rem; padding-top: 1rem; }
+    h1, h2, h3 { line-height: 1.25; }
+    h1, h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); }
+    h3 { margin-top: 2rem; }
+    li + li { margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Policy languages">
+    <a href="#english">English</a>
+    <a href="#simplified-chinese" lang="zh-CN">简体中文</a>
+  </nav>
+  <main>
+    <article id="english" aria-label="English privacy policy">
+<h1>Arcwarden Privacy Policy</h1>
+<p>Effective date: November 29, 2026</p>
+<p>Arcwarden is a Windows password manager published by TonyBlu. It is an independent client for compatible Bitwarden and Vaultwarden servers. If you sign in, you choose which server Arcwarden uses.</p>
+<h3>Account and vault data</h3>
+<p>Arcwarden uses your email address and authentication information to sign in to your chosen server. In the master-password flow, Arcwarden derives authentication and encryption material on your device. The server receives the information needed to authenticate you, including the derived sign-in proof. Sign-in through an organization or a two-step verification provider also uses the services configured for that account.</p>
+<p>Arcwarden exchanges account information, encrypted vault and attachment data, and operational metadata with the selected server to keep the vault in sync. The app decrypts vault data on your device when you unlock it. The app keeps local preferences, account information and a protected vault cache so it can work between sessions. Windows and the app&#39;s account protection settings protect locally retained authentication material. Windows Hello verification is handled by Windows.</p>
+<h3>Optional features and external services</h3>
+<ul>
+<li>Site icons are fetched using the website hostname. Arcwarden uses Bitwarden&#39;s icon service for Bitwarden cloud accounts and the configured icon service for self-hosted accounts. The icon service can see the hostname and the connection information normally sent with a web request.</li>
+<li>When you use an email-alias provider, Arcwarden sends the information needed to create an alias and authenticate the request to the provider you selected.</li>
+<li>When you create a Send, the encrypted content and sharing settings go to your selected server. Access depends on the settings you select and how you share its link.</li>
+<li>If you enable browser integration, Arcwarden communicates locally with supported Bitwarden browser extensions to handle unlock requests. Windows handles biometric verification.</li>
+<li>Import and export use the files or text you select. An import sends the resulting encrypted items to your selected server. Some export formats write readable files to the location you choose.</li>
+</ul>
+<p>Your chosen server and external services handle data according to their own privacy policies. Arcwarden has no publisher-operated service that receives your vault data.</p>
+<h3>Retention and deletion</h3>
+<p>Use account management to remove the account and its associated local data from Arcwarden. Uninstalling the Store package removes its package-managed local data. Files you exported to other folders remain where you saved them. To manage or delete data on your selected server, use its account controls or contact its operator.</p>
+<h3>Contact</h3>
+<p>For questions about this policy, contact TonyBlu at <a href="mailto:zehao100@gmail.com">zehao100@gmail.com</a>.</p>
+    </article>
+    <article id="simplified-chinese" lang="zh-CN" aria-label="简体中文隐私政策">
+<h2>Arcwarden 隐私政策</h2>
+<p>生效日期：2026 年 11 月 29 日</p>
+<p>Arcwarden 是 TonyBlu 发布的 Windows 密码管理器，是兼容 Bitwarden 和 Vaultwarden 服务器的独立客户端。登录时，你可以选择使用的服务器。</p>
+<h3>账户和密码库数据</h3>
+<p>Arcwarden 使用你的电子邮箱和身份验证信息登录所选服务器。使用主密码登录时，Arcwarden 在设备上派生身份验证和加密所需的材料，并将服务器完成验证所需的信息发送给服务器，其中包括派生的登录证明。经组织登录或双重验证时，应用也会使用该账户配置的相关服务。</p>
+<p>Arcwarden 与所选服务器交换账户信息、加密后的密码库和附件数据，以及完成同步所需的元数据。解锁后，应用在设备上解密项目。应用在本机保存偏好设置、账户信息和受保护的密码库缓存。Windows 和应用的账户保护设置保护保留在本地的验证材料。Windows Hello 由 Windows 处理。</p>
+<h3>可选功能与外部服务</h3>
+<ul>
+<li>网站图标根据网站主机名获取。Bitwarden 云账户使用 Bitwarden 的图标服务，自托管账户使用配置的图标服务。服务可以看到该主机名及网页请求通常附带的连接信息。</li>
+<li>使用电子邮件别名时，Arcwarden 向所选别名服务发送创建别名和验证请求所需的信息。</li>
+<li>创建 Send 时，加密内容和分享设置发送到所选服务器。访问由你选择的设置和分享链接的方式决定。</li>
+<li>启用浏览器集成后，Arcwarden 与受支持的 Bitwarden 扩展在本机通信以处理解锁请求。生物识别验证由 Windows 处理。</li>
+<li>导入和导出使用你选择的文件或文本。导入会把加密后的项目发送到所选服务器。部分导出格式会将可读文件写入你指定的位置。</li>
+</ul>
+<p>所选服务器和外部服务按各自的隐私政策处理数据。Arcwarden 没有由发布者运营并接收密码库数据的服务。</p>
+<h3>保留和删除</h3>
+<p>你可以在账户管理中移除账户及其在 Arcwarden 中对应的本地数据。卸载商店安装包时，Windows 会移除该包管理的本地数据。导出到其他位置的文件会留在原处。要管理或删除所选服务器上的数据，请使用该服务器的账户设置或联系其运营者。</p>
+<h3>联系方式</h3>
+<p>隐私政策相关问题请联系 TonyBlu：<a href="mailto:zehao100@gmail.com">zehao100@gmail.com</a>。</p>
+    </article>
+  </main>
+</body>
+</html>
